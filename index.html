@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НОВОСЁЛ | Агентство недвижимости</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6; /* Светлый фон для недвижимости */
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            border-top: 5px solid #0056b3; /* Синий акцент */
+        }
+        /* Стили для фото */
+        .photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; /* Круглое фото */
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 3px solid #0056b3;
+        }
+        h1 {
+            color: #0056b3;
+            margin: 0 0 10px 0;
+            font-size: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+        .info-block {
+            text-align: left;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border-left: 4px solid #0056b3;
+        }
+        .info-block p {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        .info-block strong {
+            color: #333;
+            display: inline-block;
+            width: 90px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #0056b3;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 18px;
+            transition: background 0.3s;
+            box-shadow: 0 4px 10px rgba(0,86,179,0.3);
+        }
+        .btn:hover {
+            background-color: #004494;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Сюда вставится фото, которое ты загрузишь -->
+        <img src="photo.jpg" alt="Фото" class="photo" onerror="this.style.display='none'">
+        
+        <h1>НОВОСЁЛ</h1>
+        <div class="subtitle">Агентство недвижимости</div>
+
+        <div class="info-block">
+            <p><strong>Услуги:</strong> Помощь в решении вопросов с недвижимостью.</p>
+            <p><strong>Адрес:</strong> г. Ревда, ул. Мира 23</p>
+            <p><strong>Телефон:</strong> +7 (961) 773-56-40 (Александр)</p>
+        </div>
+
+        <!-- Кнопка "Позвонить" -->
+        <a href="tel:+79617735640" class="btn">Позвонить</a>
+    </div>
+
+</body>
+</html>
+
