@@ -5,99 +5,131 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>НОВОСЁЛ | Агентство недвижимости</title>
     <style>
+        /* Убираем отступы, чтобы фон был на весь экран */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f7f6; /* Светлый фон для недвижимости */
-            color: #333;
+            background-color: #eef2f6; /* Светлый фон */
+            /* Если хочешь картинку на фоне всего экрана, раскомментируй строку ниже и загрузи фон как bg.jpg */
+            /* background-image: url('bg.jpg'); background-size: cover; */
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
+            justify-content: center;
             min-height: 100vh;
-            margin: 0;
             padding: 20px;
+            color: #333;
         }
-        .card {
-            background-color: #ffffff;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+        /* Большое лого по центру */
+        .logo-container {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .logo-container img {
+            max-width: 250px; /* Размер лого */
+            width: 100%;
+            height: auto;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1)); /* Тень для объема */
+        }
+
+        /* Карточка с инфой (на полупрозрачном фоне) */
+        .info-card {
+            background-color: rgba(255, 255, 255, 0.95); /* Белая, но с легкой прозрачностью */
+            backdrop-filter: blur(5px); /* Эффект размытия фона под карточкой */
+            border-radius: 20px;
             padding: 40px;
             max-width: 500px;
             width: 100%;
             text-align: center;
-            border-top: 5px solid #0056b3; /* Синий акцент */
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15); /* Красивая тень */
+            border-top: 5px solid #0056b3; /* Синий акцент сверху */
         }
-        /* Стили для фото */
-        .photo {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%; /* Круглое фото */
-            object-fit: cover;
-            margin-bottom: 20px;
-            border: 3px solid #0056b3;
-        }
-        h1 {
+
+        .company-name {
             color: #0056b3;
-            margin: 0 0 10px 0;
-            font-size: 28px;
+            font-size: 32px;
+            font-weight: bold;
             text-transform: uppercase;
             letter-spacing: 2px;
+            margin-bottom: 5px;
         }
+
         .subtitle {
             font-size: 16px;
             color: #666;
-            margin-bottom: 25px;
-            font-weight: 500;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
-        .info-block {
+
+        .info-list {
             text-align: left;
-            background-color: #f9f9f9;
+            margin-bottom: 30px;
+            background: #f8f9fa;
             padding: 20px;
             border-radius: 10px;
-            margin-bottom: 25px;
             border-left: 4px solid #0056b3;
         }
-        .info-block p {
-            margin: 10px 0;
+
+        .info-list p {
+            margin: 12px 0;
             font-size: 16px;
+            line-height: 1.5;
         }
-        .info-block strong {
-            color: #333;
+
+        .info-list strong {
+            color: #0056b3;
             display: inline-block;
             width: 90px;
         }
+
         .btn {
             display: inline-block;
-            padding: 15px 30px;
+            padding: 15px 40px;
             background-color: #0056b3;
             color: white;
             text-decoration: none;
-            border-radius: 8px;
+            border-radius: 50px; /* Круглая кнопка */
             font-weight: bold;
             font-size: 18px;
-            transition: background 0.3s;
-            box-shadow: 0 4px 10px rgba(0,86,179,0.3);
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,86,179,0.4);
         }
+
         .btn:hover {
             background-color: #004494;
+            transform: translateY(-2px); /* Легкий прыжок при наведении */
+            box-shadow: 0 8px 20px rgba(0,86,179,0.6);
         }
+
     </style>
 </head>
 <body>
 
-    <div class="card">
-        <!-- Сюда вставится фото, которое ты загрузишь -->
-        <img src="photo.jpg" alt="Фото" class="photo" onerror="this.style.display='none'">
-        
-        <h1>НОВОСЁЛ</h1>
+    <!-- Блок с логотипом -->
+    <div class="logo-container">
+        <!-- Убедись, что файл называется logo.png -->
+        <img src="logo.png" alt="Логотип НОВОСЁЛ" onerror="this.style.display='none'">
+    </div>
+
+    <!-- Блок с информацией -->
+    <div class="info-card">
+        <div class="company-name">НОВОСЁЛ</div>
         <div class="subtitle">Агентство недвижимости</div>
 
-        <div class="info-block">
+        <div class="info-list">
             <p><strong>Услуги:</strong> Помощь в решении вопросов с недвижимостью.</p>
             <p><strong>Адрес:</strong> г. Ревда, ул. Мира 23</p>
             <p><strong>Телефон:</strong> +7 (961) 773-56-40 (Александр)</p>
         </div>
 
-        <!-- Кнопка "Позвонить" -->
         <a href="tel:+79617735640" class="btn">Позвонить</a>
     </div>
 
